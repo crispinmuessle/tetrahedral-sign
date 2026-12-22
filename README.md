@@ -11,8 +11,9 @@ of the 16-cell.
 **Status: tested by computer, with a proof on paper that no specialist has checked.** Rules 1 and 2
 are proved in [`note/proof.md`](note/proof.md) from Hilbert reciprocity, using facts about the two
 fields that were computed and not proved by hand. The general statement is only tested. Lean checks
-one elementary step, that the sign in rule 1 does not depend on the root
-([`TetrahedralSign.lean`](TetrahedralSign.lean)); the rules themselves are not formalized. Nothing
+two parts of rule 1 ([`TetrahedralSign.lean`](TetrahedralSign.lean)): that the sign does not
+depend on the root, and the rule itself for the primes whose norm element has the form
+A + B·t, a thin family. The general case of rule 1, and rule 2, are not formalized. Nothing
 here is claimed to be new; see [Is this new?](#is-this-new)
 
 ## The sign
@@ -108,10 +109,13 @@ Not checked, or not done:
 - Astra states that the fields of rule 2 have the smallest octic discriminant, 3⁶·61⁴, among fields
   of this kind with finite ramification over M ([`astra/README.md`](astra/README.md),
   [`astra/minimum.gp`](astra/minimum.gp)). This has not been checked by anyone else.
-- Lean checks only that the sign in rule 1 is the same for all four roots
-  ([`TetrahedralSign.lean`](TetrahedralSign.lean), checked at <https://live.lean-lang.org> on
-  2026-12-22 with Lean 4 v4.38.0-rc2 and the latest Mathlib: no errors, no `sorry`). The rules
-  themselves are not formalized.
+- Lean checks two things about rule 1 ([`TetrahedralSign.lean`](TetrahedralSign.lean), checked
+  at <https://live.lean-lang.org> on 2026-12-22 with Lean 4 v4.38.0-rc2 and the latest Mathlib:
+  no errors, no `sorry`). First, the sign is the same for all four roots. Second, rule 1 holds
+  for every prime p = ±N(A + B·t) with A, B whole numbers: the sign is +1 exactly when the norm
+  is +p. Only a thin family of primes has such an element: 750 of the 480,109 primes below 10⁸
+  (452 with sign +1, 298 with sign −1). Rule 1 for a general element a + bt + ct² + dt³, and
+  rule 2, are not formalized.
 - Not checked by a specialist in algebraic number theory.
 
 ## Is this new?
@@ -138,7 +142,8 @@ Within the project, the statements were found and the computations run by the AI
 
 - Claude (Anthropic) found rule 1 and the general statement on 2026-12-21, gave the sketch of the
   reason, wrote and ran `checks/check_24cell.py`, rechecked Astra's lists, wrote out the
-  proof in `note/proof.md`, and wrote the Lean file.
+  proof in `note/proof.md`, and wrote the Lean file, including the proof of rule 1 for the
+  elements A + B·t.
 - GPT-6.3 Astra (OpenAI) checked rule 1 independently with its own formula for the sign
   (w = t² − 8) up to 10⁸, added the two points to the argument, found rule 2 and the explanation
   of its remainder mod 3 (the local argument that the proof note writes out), and made the

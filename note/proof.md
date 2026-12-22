@@ -136,8 +136,10 @@ modulo 3 to the square of the norm of z from 𝔽₉ to 𝔽₃, which is 1.)
 ## What Lean checks
 
 The reciprocity step (Lemma 2, Lemma 3) needs the Hilbert product formula for a quartic field,
-which Mathlib does not have. One step is elementary and is checked in Lean, in
-[`TetrahedralSign.lean`](../TetrahedralSign.lean): the last sentence of Lemma 1 for rule 1.
+which Mathlib does not have. Two parts are elementary and are checked in Lean, in
+[`TetrahedralSign.lean`](../TetrahedralSign.lean).
+
+**First part: the last sentence of Lemma 1 for rule 1.**
 
 > Let a ≠ b be roots of f = t⁴ − t³ − 7t² + 2t + 9 in a field. Then (a + 2)(b + 2) is a nonzero
 > square. So, modulo any prime p, −(a + 2) is a square exactly when −(b + 2) is.
@@ -151,6 +153,30 @@ so (a + 2)(b + 2) = (H/(a − b))² for two distinct roots. The file was checked
 <https://live.lean-lang.org> with Lean 4 v4.38.0-rc2 and the latest Mathlib: no errors, no
 `sorry`, and `#print axioms` reports only `propext`, `Classical.choice` and `Quot.sound`.
 
-Not in Lean: Lemma 2, Lemma 3, Theorems 1 and 2, and the computed facts. Astra has proposed a
+**Second part: rule 1 for norm elements of the form x + y·u, u = t + 2.** The norm of x + y·u is
+
+    G(x, y) = x⁴ + 9x³y + 23x²y² + 14xy³ + y⁴.
+
+> Let x, y be coprime nonzero integers and n = s·G(x, y) an odd positive integer, s = ±1.
+> Then the Jacobi symbol (xy / n) equals s. (`jacobi_linear`)
+>
+> So if p = s·G(x, y) is prime, then for every root b of f modulo p, −(b + 2) is a square
+> modulo p exactly when s = +1. (`rule1_linear`)
+
+This is Theorem 1 for these primes, with no computed field fact and no Hilbert symbol used.
+The proof: G ≡ y⁴ mod x and G ≡ x⁴ mod y, so after splitting x and y into sign, power of 2 and
+odd part, quadratic reciprocity for Jacobi symbols turns (x / n)(y / n) into an expression in
+the residues mod 8 of the odd parts, the powers of 2 and the signs. That expression equals s in
+each of the finitely many cases, provided x and y have opposite signs when s = −1, which holds
+because G(x, y) > 0 when xy > 0. Lean checks the finite list by `decide`. The root attached to
+x + y·u is r = −x/y − 2, and −(r + 2) = x/y differs from xy by the square y². The family is
+thin: below 10⁸ it has 750 of the 480,109 primes that split completely (452 with s = +1, 298
+with s = −1; Claude's count, 2026-12-22). Examples: 599 = G(−11, 2), −919 = G(−2, 5).
+
+The whole file was checked again on 2026-12-22 the same way: no errors, no `sorry`, same three
+axioms.
+
+Not in Lean: Lemma 2 for a general element, Lemma 3, Theorem 1 in general, Theorem 2, and the
+computed facts. Astra has proposed a
 route to Lemma 2 through ordinary Jacobi reciprocity for the leading minors of two integer
 matrices. It has an open step (a choice of compatible bases) and has not been checked by Claude.
