@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The tetrahedral sign of a prime"
+type: software
+authors:
+  - family-names: Muessle
+    given-names: Crispin
+date-released: 2026-12-22
+url: "https://github.com/crispinmuessle/tetrahedral-sign"
+repository-code: "https://github.com/crispinmuessle/tetrahedral-sign"
+license: Apache-2.0
+abstract: >-
+  Two rules, tested by computer and not proved, that read the Frobenius sign of a prime in an
+  SL(2,3) number field off a norm from a quartic subfield, with the scripts and data for the
+  numerical checks. Found with AI assistance, as described in the README.

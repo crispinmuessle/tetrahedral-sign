@@ -1,0 +1,24 @@
+quartic y^4 - y^3 - 7*y^2 + 2*y + 9  index 1  disc 26569
+radicand y^2 - 8  octic x^8 + 17*x^6 + 95*x^4 + 174*x^2 + 1
+reduced x^8 - x^7 + x^6 - 4*x^5 + 5*x^4 - 8*x^3 + 4*x^2 - 8*x + 16  octic disc 705911761
+relative discriminant norm 1
+closure group [24, 3]  signature [0, 12]  disc Mat([163, 16])
+norms [599, 751, -241, -647]
+unit identity 1
+cubic disc 26569  contained in M 1  M [12, 3]  disc Mat([163, 8])
+x^3 + x^2 - 54*x - 169  class group [2, 2]  narrow [2, 2]
+y^4 - y^3 - 7*y^2 + 2*y + 9  class group []  narrow [2]
+quartic y^4 - 7*y^2 - 3*y + 1  index 1  disc 33489
+radicand y^2 - 8  octic x^8 + 18*x^6 + 99*x^4 + 153*x^2 + 9
+reduced x^8 + x^6 - 3*x^5 - 3*x^4 - 6*x^3 + 4*x^2 + 16  octic disc 10093618089
+relative discriminant norm 9
+closure group [24, 3]  signature [0, 12]  disc [3, 18; 61, 16]
+quartic y^4 - 7*y^2 - 3*y + 1  index 1  disc 33489
+radicand y^3 + 3*y^2 + y  octic x^8 - 51*x^6 + 99*x^4 - 54*x^2 + 9
+reduced x^8 - 4*x^7 - 4*x^6 + 23*x^5 + 4*x^4 - 38*x^3 - x^2 + 16*x + 4  octic disc 10093618089
+relative discriminant norm 9
+closure group [24, 3]  signature [24, 0]  disc [3, 18; 61, 16]
+y^4 - 7*y^2 - 3*y + 1  class group []  narrow [2]
+resolvent y^3 - y^2 - 20*y + 9  disc 3721
+examples [-233, -419]
+small totally real A4 quartics [33489, 26569]

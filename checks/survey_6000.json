@@ -1,0 +1,1942 @@
+[
+ {
+  "f": 163,
+  "cubic": "x^3 + x^2 - 54*x - 169",
+  "quartic": "x^4 - x^3 - 7*x^2 + 2*x + 9",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 51,
+  "largest_prime": 10589
+ },
+ {
+  "f": 277,
+  "cubic": "x^3 + x^2 - 92*x + 236",
+  "quartic": "x^4 - x^3 - 11*x^2 + 4*x + 12",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 11597
+ },
+ {
+  "f": 349,
+  "cubic": "x^3 + x^2 - 116*x - 517",
+  "quartic": "x^4 - x^3 - 10*x^2 + 3*x + 20",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 12547
+ },
+ {
+  "f": 397,
+  "cubic": "x^3 + x^2 - 132*x - 544",
+  "quartic": "x^4 - 13*x^2 - 2*x + 19",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10091
+ },
+ {
+  "f": 547,
+  "cubic": "x^3 + x^2 - 182*x - 81",
+  "quartic": "x^4 - 21*x^2 - 3*x + 100",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 9679
+ },
+ {
+  "f": 607,
+  "cubic": "x^3 + x^2 - 202*x - 1169",
+  "quartic": "x^4 - 2*x^3 - 13*x^2 + 7*x + 33",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 9719
+ },
+ {
+  "f": 679,
+  "cubic": "x^3 - x^2 - 226*x + 176",
+  "quartic": "x^4 - x^3 - 24*x^2 + 19*x + 117",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 10169
+ },
+ {
+  "f": 703,
+  "cubic": "x^3 - x^2 - 234*x + 729",
+  "quartic": "x^4 - 2*x^3 - 19*x^2 + 19*x + 19",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 709,
+  "cubic": "x^3 + x^2 - 236*x + 1313",
+  "quartic": "x^4 - 17*x^2 - 13*x + 35",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10789
+ },
+ {
+  "f": 711,
+  "cubic": "x^3 - 237*x - 316",
+  "quartic": "x^4 - x^3 - 24*x^2 + x + 11",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 763,
+  "cubic": "x^3 - x^2 - 254*x + 1639",
+  "quartic": "x^4 - x^3 - 16*x^2 + 17*x + 38",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 46,
+  "largest_prime": 10369
+ },
+ {
+  "f": 853,
+  "cubic": "x^3 + x^2 - 284*x + 1011",
+  "quartic": "x^4 - x^3 - 28*x^2 + 31*x - 2",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 11969
+ },
+ {
+  "f": 937,
+  "cubic": "x^3 + x^2 - 312*x - 2221",
+  "quartic": "x^4 - x^3 - 16*x^2 + 11*x + 54",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 11311
+ },
+ {
+  "f": 949,
+  "cubic": "x^3 - x^2 - 316*x + 2144",
+  "quartic": "x^4 - 19*x^2 - 8*x + 49",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 45,
+  "largest_prime": 10007
+ },
+ {
+  "f": 1009,
+  "cubic": "x^3 + x^2 - 336*x - 1719",
+  "quartic": "x^4 - x^3 - 28*x^2 + 59*x + 4",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 1143,
+  "cubic": "x^3 - 381*x - 127",
+  "quartic": "x^4 - x^3 - 30*x^2 + 11*x + 208",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 45,
+  "largest_prime": 10733
+ },
+ {
+  "f": 1147,
+  "cubic": "x^3 - x^2 - 382*x + 2209",
+  "quartic": "x^4 - 2*x^3 - 25*x^2 - 3*x + 45",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10607
+ },
+ {
+  "f": 1197,
+  "cubic": "x^3 - 399*x + 2926",
+  "quartic": "x^4 - x^3 - 30*x^2 - 41*x + 35",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 11119
+ },
+ {
+  "f": 1267,
+  "cubic": "x^3 - x^2 - 422*x + 3144",
+  "quartic": "x^4 - x^3 - 31*x^2 - 42*x + 36",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10321
+ },
+ {
+  "f": 1333,
+  "cubic": "x^3 - x^2 - 444*x + 3604",
+  "quartic": "x^4 - x^3 - 22*x^2 - x + 71",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 53,
+  "largest_prime": 11519
+ },
+ {
+  "f": 1399,
+  "cubic": "x^3 + x^2 - 466*x + 3368",
+  "quartic": "x^4 - x^3 - 23*x^2 + 18*x + 68",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 57,
+  "largest_prime": 9281
+ },
+ {
+  "f": 1413,
+  "cubic": "x^3 - 471*x - 3925",
+  "quartic": "x^4 - x^3 - 30*x^2 + 67*x + 26",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 44,
+  "largest_prime": 11689
+ },
+ {
+  "f": 1699,
+  "cubic": "x^3 + x^2 - 566*x - 4216",
+  "quartic": "x^4 - x^3 - 28*x^2 + 5*x + 75",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 1789,
+  "cubic": "x^3 + x^2 - 596*x - 5632",
+  "quartic": "x^4 - 31*x^2 - 44*x + 69",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 11621
+ },
+ {
+  "f": 1879,
+  "cubic": "x^3 + x^2 - 626*x - 5289",
+  "quartic": "x^4 - x^3 - 28*x^2 + 13*x + 88",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 48,
+  "largest_prime": 11113
+ },
+ {
+  "f": 1899,
+  "cubic": "x^3 - 633*x - 3376",
+  "quartic": "x^4 - x^3 - 39*x^2 - 50*x + 44",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 46,
+  "largest_prime": 11287
+ },
+ {
+  "f": 1899,
+  "cubic": "x^3 - 633*x + 6119",
+  "quartic": "x^4 - x^3 - 24*x^2 + x + 110",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 55,
+  "largest_prime": 11351
+ },
+ {
+  "f": 1951,
+  "cubic": "x^3 + x^2 - 650*x - 289",
+  "quartic": "x^4 - x^3 - 38*x^2 + 25*x + 36",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 11131
+ },
+ {
+  "f": 1957,
+  "cubic": "x^3 - x^2 - 652*x - 6016",
+  "quartic": "x^4 - x^3 - 26*x^2 - x + 107",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 44,
+  "largest_prime": 11411
+ },
+ {
+  "f": 2077,
+  "cubic": "x^3 - x^2 - 692*x + 7231",
+  "quartic": "x^4 - x^3 - 25*x^2 + 24*x + 115",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 55,
+  "largest_prime": 12553
+ },
+ {
+  "f": 2131,
+  "cubic": "x^3 + x^2 - 710*x - 7419",
+  "quartic": "x^4 - x^3 - 25*x^2 + 10*x + 123",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 46,
+  "largest_prime": 10487
+ },
+ {
+  "f": 2169,
+  "cubic": "x^3 - 723*x + 3374",
+  "quartic": "x^4 - x^3 - 42*x^2 - 53*x + 47",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 11383
+ },
+ {
+  "f": 2169,
+  "cubic": "x^3 - 723*x - 7471",
+  "quartic": "x^4 - 27*x^2 - 17*x + 120",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 56,
+  "largest_prime": 11933
+ },
+ {
+  "f": 2311,
+  "cubic": "x^3 + x^2 - 770*x + 7361",
+  "quartic": "x^4 - 2*x^3 - 29*x^2 + 11*x + 117",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 11393
+ },
+ {
+  "f": 2353,
+  "cubic": "x^3 - x^2 - 784*x + 7669",
+  "quartic": "x^4 - 31*x^2 - 5*x + 116",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 53,
+  "largest_prime": 10459
+ },
+ {
+  "f": 2587,
+  "cubic": "x^3 - x^2 - 862*x - 8815",
+  "quartic": "x^4 - 2*x^3 - 49*x^2 + 45*x - 7",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 48,
+  "largest_prime": 10141
+ },
+ {
+  "f": 2689,
+  "cubic": "x^3 + x^2 - 896*x + 5876",
+  "quartic": "x^4 - x^3 - 65*x^2 + 256*x - 192",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 51,
+  "largest_prime": 10771
+ },
+ {
+  "f": 2709,
+  "cubic": "x^3 - 903*x + 10234",
+  "quartic": "x^4 - x^3 - 30*x^2 + 31*x + 143",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 56,
+  "largest_prime": 10771
+ },
+ {
+  "f": 2743,
+  "cubic": "x^3 - x^2 - 914*x + 10464",
+  "quartic": "x^4 - x^3 - 31*x^2 + 2*x + 148",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 54,
+  "largest_prime": 10613
+ },
+ {
+  "f": 2797,
+  "cubic": "x^3 + x^2 - 932*x + 8909",
+  "quartic": "x^4 - 35*x^2 - 13*x + 131",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 54,
+  "largest_prime": 11443
+ },
+ {
+  "f": 2803,
+  "cubic": "x^3 + x^2 - 934*x + 9551",
+  "quartic": "x^4 - x^3 - 52*x^2 + 17*x + 4",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10883
+ },
+ {
+  "f": 2881,
+  "cubic": "x^3 - x^2 - 960*x - 10457",
+  "quartic": "x^4 - x^3 - 41*x^2 - 52*x + 113",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 10267
+ },
+ {
+  "f": 2977,
+  "cubic": "x^3 - x^2 - 992*x + 441",
+  "quartic": "x^4 - x^3 - 48*x^2 + 17*x + 548",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 54,
+  "largest_prime": 11909
+ },
+ {
+  "f": 3037,
+  "cubic": "x^3 + x^2 - 1012*x - 5849",
+  "quartic": "x^4 - 43*x^2 - 7*x + 99",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 54,
+  "largest_prime": 9547
+ },
+ {
+  "f": 3193,
+  "cubic": "x^3 - x^2 - 1064*x + 6859",
+  "quartic": "x^4 - x^3 - 46*x^2 - 33*x + 98",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 3199,
+  "cubic": "x^3 - x^2 - 1066*x - 13033",
+  "quartic": "x^4 - 2*x^3 - 35*x^2 - 7*x + 168",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 56,
+  "largest_prime": 12071
+ },
+ {
+  "f": 3271,
+  "cubic": "x^3 + x^2 - 1090*x - 848",
+  "quartic": "x^4 - x^3 - 51*x^2 + 36*x + 592",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 44,
+  "largest_prime": 10831
+ },
+ {
+  "f": 3303,
+  "cubic": "x^3 - 1101*x - 1468",
+  "quartic": "x^4 - x^3 - 51*x^2 - 6*x + 60",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 51,
+  "largest_prime": 12497
+ },
+ {
+  "f": 3357,
+  "cubic": "x^3 - 1119*x - 9325",
+  "quartic": "x^4 - 57*x^2 - 55*x + 9",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10259
+ },
+ {
+  "f": 3409,
+  "cubic": "x^3 - x^2 - 1136*x + 10732",
+  "quartic": "x^4 - x^3 - 56*x^2 + 23*x + 17",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 46,
+  "largest_prime": 10831
+ },
+ {
+  "f": 3517,
+  "cubic": "x^3 + x^2 - 1172*x - 14589",
+  "quartic": "x^4 - 37*x^2 - 17*x + 179",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 53,
+  "largest_prime": 11279
+ },
+ {
+  "f": 3667,
+  "cubic": "x^3 - x^2 - 1222*x + 16841",
+  "quartic": "x^4 - 2*x^3 - 31*x^2 + 21*x + 215",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 48,
+  "largest_prime": 10993
+ },
+ {
+  "f": 3667,
+  "cubic": "x^3 - x^2 - 1222*x + 5840",
+  "quartic": "x^4 - x^3 - 49*x^2 + 54*x + 92",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 56,
+  "largest_prime": 10799
+ },
+ {
+  "f": 3727,
+  "cubic": "x^3 + x^2 - 1242*x - 3865",
+  "quartic": "x^4 - 2*x^3 - 61*x^2 - 93*x + 47",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 40,
+  "largest_prime": 11527
+ },
+ {
+  "f": 3913,
+  "cubic": "x^3 + x^2 - 1304*x - 1884",
+  "quartic": "x^4 - x^3 - 58*x^2 - 69*x + 63",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 10781
+ },
+ {
+  "f": 3937,
+  "cubic": "x^3 - x^2 - 1312*x + 14144",
+  "quartic": "x^4 - 55*x^2 - 122*x + 76",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 11827
+ },
+ {
+  "f": 4099,
+  "cubic": "x^3 + x^2 - 1366*x - 10627",
+  "quartic": "x^4 - x^3 - 70*x^2 - 187*x - 20",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 42,
+  "largest_prime": 9539
+ },
+ {
+  "f": 4207,
+  "cubic": "x^3 - x^2 - 1402*x + 19321",
+  "quartic": "x^4 - 2*x^3 - 49*x^2 - 49*x + 175",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 9533
+ },
+ {
+  "f": 4207,
+  "cubic": "x^3 - x^2 - 1402*x - 14335",
+  "quartic": "x^4 - x^3 - 91*x^2 - 7*x + 714",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 58,
+  "largest_prime": 10979
+ },
+ {
+  "f": 4219,
+  "cubic": "x^3 + x^2 - 1406*x - 625",
+  "quartic": "x^4 - 57*x^2 - 5*x + 784",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 53,
+  "largest_prime": 10427
+ },
+ {
+  "f": 4221,
+  "cubic": "x^3 - 1407*x + 469",
+  "quartic": "x^4 - 2*x^3 - 57*x^2 + 43*x + 763",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 54,
+  "largest_prime": 9973
+ },
+ {
+  "f": 4261,
+  "cubic": "x^3 + x^2 - 1420*x - 2525",
+  "quartic": "x^4 - 2*x^3 - 63*x^2 + 11*x + 729",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 41,
+  "largest_prime": 11161
+ },
+ {
+  "f": 4291,
+  "cubic": "x^3 - x^2 - 1430*x + 10648",
+  "quartic": "x^4 - x^3 - 65*x^2 + 134*x - 28",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 4303,
+  "cubic": "x^3 - x^2 - 1434*x + 15937",
+  "quartic": "x^4 - 2*x^3 - 49*x^2 - 23*x + 170",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 10663
+ },
+ {
+  "f": 4329,
+  "cubic": "x^3 - 1443*x + 16354",
+  "quartic": "x^4 - 45*x^2 - 8*x + 192",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 9209
+ },
+ {
+  "f": 4351,
+  "cubic": "x^3 - x^2 - 1450*x - 3223",
+  "quartic": "x^4 - 63*x^2 - 11*x + 757",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 56,
+  "largest_prime": 10243
+ },
+ {
+  "f": 4357,
+  "cubic": "x^3 + x^2 - 1452*x + 18719",
+  "quartic": "x^4 - x^3 - 41*x^2 + 32*x + 215",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 4381,
+  "cubic": "x^3 - x^2 - 1460*x - 16875",
+  "quartic": "x^4 - x^3 - 44*x^2 + 15*x + 200",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 11681
+ },
+ {
+  "f": 4491,
+  "cubic": "x^3 - 1497*x + 5489",
+  "quartic": "x^4 - x^3 - 66*x^2 + 47*x + 748",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 48,
+  "largest_prime": 12473
+ },
+ {
+  "f": 4561,
+  "cubic": "x^3 + x^2 - 1520*x - 6757",
+  "quartic": "x^4 - 2*x^3 - 69*x^2 + 11*x + 738",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 4567,
+  "cubic": "x^3 + x^2 - 1522*x - 1184",
+  "quartic": "x^4 - x^3 - 76*x^2 + 273*x - 169",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 10331
+ },
+ {
+  "f": 4639,
+  "cubic": "x^3 + x^2 - 1546*x + 6529",
+  "quartic": "x^4 - x^3 - 72*x^2 + 103*x + 702",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 4681,
+  "cubic": "x^3 - x^2 - 1560*x + 7975",
+  "quartic": "x^4 - 2*x^3 - 69*x^2 + 41*x + 753",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 47,
+  "largest_prime": 10457
+ },
+ {
+  "f": 4699,
+  "cubic": "x^3 - x^2 - 1566*x - 23321",
+  "quartic": "x^4 - 2*x^3 - 41*x^2 - 5*x + 254",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 48,
+  "largest_prime": 10789
+ },
+ {
+  "f": 4789,
+  "cubic": "x^3 + x^2 - 1596*x - 17737",
+  "quartic": "x^4 - x^3 - 87*x^2 + 142*x + 531",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 46,
+  "largest_prime": 10993
+ },
+ {
+  "f": 4801,
+  "cubic": "x^3 + x^2 - 1600*x - 22049",
+  "quartic": "x^4 - x^3 - 46*x^2 + 63*x + 208",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 58,
+  "largest_prime": 11069
+ },
+ {
+  "f": 4819,
+  "cubic": "x^3 - x^2 - 1606*x + 9281",
+  "quartic": "x^4 - 2*x^3 - 55*x^2 + 15*x + 142",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 9949
+ },
+ {
+  "f": 4867,
+  "cubic": "x^3 - x^2 - 1622*x + 25056",
+  "quartic": "x^4 - x^3 - 71*x^2 - 42*x - 4",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 57,
+  "largest_prime": 11467
+ },
+ {
+  "f": 5131,
+  "cubic": "x^3 - x^2 - 1710*x + 15583",
+  "quartic": "x^4 - 2*x^3 - 77*x^2 - 119*x - 7",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 48,
+  "largest_prime": 11161
+ },
+ {
+  "f": 5143,
+  "cubic": "x^3 - x^2 - 1714*x - 20953",
+  "quartic": "x^4 - x^3 - 71*x^2 + 254*x - 55",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 44,
+  "largest_prime": 10303
+ },
+ {
+  "f": 5197,
+  "cubic": "x^3 + x^2 - 1732*x - 25600",
+  "quartic": "x^4 - x^3 - 46*x^2 + 55*x + 243",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 10597
+ },
+ {
+  "f": 5257,
+  "cubic": "x^3 - x^2 - 1752*x + 22975",
+  "quartic": "x^4 - x^3 - 49*x^2 + 44*x + 227",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   4
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "f": 5263,
+  "cubic": "x^3 - x^2 - 1754*x + 28849",
+  "quartic": "x^4 - x^3 - 37*x^2 + 14*x + 321",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 11411
+ },
+ {
+  "f": 5479,
+  "cubic": "x^3 + x^2 - 1826*x + 13799",
+  "quartic": "x^4 - x^3 - 87*x^2 + 168*x + 697",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 11083
+ },
+ {
+  "f": 5509,
+  "cubic": "x^3 - x^2 - 1836*x + 22240",
+  "quartic": "x^4 - x^3 - 52*x^2 + 35*x + 225",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 10103
+ },
+ {
+  "f": 5571,
+  "cubic": "x^3 - 1857*x - 30331",
+  "quartic": "x^4 - x^3 - 48*x^2 - 39*x + 282",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 59,
+  "largest_prime": 11117
+ },
+ {
+  "f": 5587,
+  "cubic": "x^3 - x^2 - 1862*x + 30625",
+  "quartic": "x^4 - x^3 - 52*x^2 + 113*x + 212",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 50,
+  "largest_prime": 11777
+ },
+ {
+  "f": 5629,
+  "cubic": "x^3 - x^2 - 1876*x - 22933",
+  "quartic": "x^4 - 59*x^2 - 103*x + 179",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 51,
+  "largest_prime": 12889
+ },
+ {
+  "f": 5659,
+  "cubic": "x^3 + x^2 - 1886*x + 29343",
+  "quartic": "x^4 - x^3 - 59*x^2 - 102*x + 207",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 9479
+ },
+ {
+  "f": 5679,
+  "cubic": "x^3 - 1893*x + 27764",
+  "quartic": "x^4 - x^3 - 84*x^2 - 167*x - 73",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 49,
+  "largest_prime": 10093
+ },
+ {
+  "f": 5767,
+  "cubic": "x^3 - x^2 - 1922*x + 22000",
+  "quartic": "x^4 - x^3 - 96*x^2 + 195*x + 625",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 51,
+  "largest_prime": 11959
+ },
+ {
+  "f": 5779,
+  "cubic": "x^3 + x^2 - 1926*x - 17551",
+  "quartic": "x^4 - 103*x^2 - 19*x + 2487",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 53,
+  "largest_prime": 11923
+ },
+ {
+  "f": 5941,
+  "cubic": "x^3 - x^2 - 1980*x - 17603",
+  "quartic": "x^4 - 73*x^2 - 25*x + 51",
+  "cl2_K4": [
+   2
+  ],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   4
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "real",
+  "primes": 100,
+  "agree": 100,
+  "plus": 45,
+  "largest_prime": 11171
+ },
+ {
+  "f": 5947,
+  "cubic": "x^3 - x^2 - 1982*x + 24669",
+  "quartic": "x^4 - 99*x^2 - 141*x + 670",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 51,
+  "largest_prime": 10079
+ },
+ {
+  "f": 5953,
+  "cubic": "x^3 + x^2 - 1984*x - 29324",
+  "quartic": "x^4 - 2*x^3 - 49*x^2 + 46*x + 273",
+  "cl2_K4": [],
+  "narrow_cl2_K4": [
+   2
+  ],
+  "cl2_K6": [
+   2
+  ],
+  "narrow_cl2_K6": [
+   4
+  ],
+  "type": "complex",
+  "primes": 100,
+  "agree": 100,
+  "plus": 52,
+  "largest_prime": 11177
+ }
+]
