@@ -19,6 +19,17 @@ computed field fact, see [`note/proof.md`](note/proof.md)), and that every such 
 Rule 2 and the general statement are not formalized. Nothing here is claimed to be new; see
 [Is this new?](#is-this-new)
 
+![The 24-cell: the 24 unit quaternions of the binary tetrahedral group, drawn as a glass model](figures/24-cell.png)
+
+*The 24-cell, projected from four dimensions. Its 24 corners are the elements of the binary
+tetrahedral group SL(2,3) written as unit quaternions: the eight large balls are the quaternion
+group ±1 (cream), ±i (teal), ±j (orange), ±k (violet), and the sixteen small pink balls are
+(±1 ± i ± j ± k)/2. The 96 edges join corners at distance 1; blue edges run between two pink
+corners, gold edges between a pink corner and a quaternion-group corner. The sign of a prime is
+its Frobenius in the centre {+1, −1}, the two cream balls. The picture shows the group, not the
+rule or its proof. Rendered by Claude (Anthropic) in Blender, 21 December 2026; script in
+[`figures/render_24cell.py`](figures/render_24cell.py).*
+
 ## The sign
 
 Take a quartic polynomial whose splitting field M has Galois group A₄ (the rotations of a
