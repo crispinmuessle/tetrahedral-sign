@@ -8,13 +8,16 @@ of the 16-cell.
 
 **By Crispin Muessle.** Found with AI assistance; see [How this was made](#how-this-was-made).
 
-**Status: tested by computer, with a proof on paper that no specialist has checked.** Rules 1 and 2
-are proved in [`note/proof.md`](note/proof.md) from Hilbert reciprocity, using facts about the two
-fields that were computed and not proved by hand. The general statement is only tested. Lean checks
-two parts of rule 1 ([`TetrahedralSign.lean`](TetrahedralSign.lean)): that the sign does not
-depend on the root, and the rule itself for the primes whose norm element has the form
-A + B·t, a thin family. The general case of rule 1, and rule 2, are not formalized. Nothing
-here is claimed to be new; see [Is this new?](#is-this-new)
+**Status: rule 1 is machine-checked in Lean; rule 2 is tested by computer, with a proof on paper
+that no specialist has checked.** [`TetrahedralSign.lean`](TetrahedralSign.lean) proves rule 1 in
+the form "for an odd prime p modulo which the quartic has four roots, and p = s·N(a + bu + cu² +
+du³) with s = ±1 and u = t + 2, the number −(β + 2) is a square modulo p for every root β exactly
+when s = +1" (theorem `TetrahedralSign.rule1`). The file builds with Lean 4 and Mathlib on GitHub
+(see the "Lean check" workflow), with no `sorry` and only the three standard axioms. Two things
+are not in Lean: that −(β + 2) being a square is the same as the Frobenius sign defined below (a
+computed field fact, see [`note/proof.md`](note/proof.md)), and that every such prime is ± a norm.
+Rule 2 and the general statement are not formalized. Nothing here is claimed to be new; see
+[Is this new?](#is-this-new)
 
 ## The sign
 
@@ -109,13 +112,13 @@ Not checked, or not done:
 - Astra states that the fields of rule 2 have the smallest octic discriminant, 3⁶·61⁴, among fields
   of this kind with finite ramification over M ([`astra/README.md`](astra/README.md),
   [`astra/minimum.gp`](astra/minimum.gp)). This has not been checked by anyone else.
-- Lean checks two things about rule 1 ([`TetrahedralSign.lean`](TetrahedralSign.lean), checked
-  at <https://live.lean-lang.org> on 2026-12-22 with Lean 4 v4.38.0-rc2 and the latest Mathlib:
-  no errors, no `sorry`). First, the sign is the same for all four roots. Second, rule 1 holds
-  for every prime p = ±N(A + B·t) with A, B whole numbers: the sign is +1 exactly when the norm
-  is +p. Only a thin family of primes has such an element: 750 of the 480,109 primes below 10⁸
-  (452 with sign +1, 298 with sign −1). Rule 1 for a general element a + bt + ct² + dt³, and
-  rule 2, are not formalized.
+- Lean checks rule 1 as an arithmetic statement ([`TetrahedralSign.lean`](TetrahedralSign.lean),
+  built on GitHub on 2026-12-22 with Lean 4 v4.38.0-rc2 and Mathlib, no errors, no `sorry`): for
+  an odd prime p modulo which the quartic has four roots and p = ±N(a + bu + cu² + du³), u = t + 2,
+  the number −(β + 2) is a square modulo p for every root β exactly when the norm is +p. Lean does
+  not check that this square class is the Frobenius sign, nor that every such prime is ± a norm;
+  those rest on the computed field facts in the proof note. Rule 2 and the general statement are
+  not formalized.
 - Not checked by a specialist in algebraic number theory.
 
 ## Is this new?
@@ -142,13 +145,16 @@ Within the project, the statements were found and the computations run by the AI
 
 - Claude (Anthropic) found rule 1 and the general statement on 2026-12-21, gave the sketch of the
   reason, wrote and ran `checks/check_24cell.py`, rechecked Astra's lists, wrote out the
-  proof in `note/proof.md`, and wrote the Lean file, including the proof of rule 1 for the
-  elements A + B·t.
+  proof in `note/proof.md`, and wrote the Lean file apart from Astra's part named below,
+  including the formal proof of rule 1.
 - GPT-6.3 Astra (OpenAI) checked rule 1 independently with its own formula for the sign
   (w = t² − 8) up to 10⁸, added the two points to the argument, found rule 2 and the explanation
   of its remainder mod 3 (the local argument that the proof note writes out), and made the
-  minimality statement. It reviewed the proof note and found the polynomial identity that the
-  Lean file checks. Astra's files are in
+  minimality statement. It reviewed the proof note, found the polynomial identity behind
+  `sign_well_defined`, proposed the elementary route by which the Lean file proves rule 1 (two
+  integral forms, Jacobi reciprocity on their leading minors, a four-square identity), and wrote
+  the Lean text of the first sections of part 3 (up to `sign_of_certificate`), which Claude typed
+  in from Astra's output. Astra's files are in
   [`astra/`](astra/) exactly as Astra wrote them.
 - Computations were done with PARI/GP.
 

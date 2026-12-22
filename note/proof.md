@@ -136,7 +136,7 @@ modulo 3 to the square of the norm of z from 𝔽₉ to 𝔽₃, which is 1.)
 ## What Lean checks
 
 The reciprocity step (Lemma 2, Lemma 3) needs the Hilbert product formula for a quartic field,
-which Mathlib does not have. Two parts are elementary and are checked in Lean, in
+which Mathlib does not have. Rule 1 can be reached without it, and that is checked in Lean, in
 [`TetrahedralSign.lean`](../TetrahedralSign.lean).
 
 **First part: the last sentence of Lemma 1 for rule 1.**
@@ -176,7 +176,37 @@ with s = −1; Claude's count, 2026-12-22). Examples: 599 = G(−11, 2), −919 
 The whole file was checked again on 2026-12-22 the same way: no errors, no `sorry`, same three
 axioms.
 
-Not in Lean: Lemma 2 for a general element, Lemma 3, Theorem 1 in general, Theorem 2, and the
-computed facts. Astra has proposed a
-route to Lemma 2 through ordinary Jacobi reciprocity for the leading minors of two integer
-matrices. It has an open step (a choice of compatible bases) and has not been checked by Claude.
+**Third part: rule 1 for every norm element** (added 2026-12-22). With u = t + 2, a root of
+g = u⁴ − 9u³ + 23u² − 14u + 1, write `normU a b c d` for the norm of π = a + bu + cu² + du³,
+computed as the determinant of the Hankel form (x, y) ↦ λ(πxy), λ = coefficient of u³.
+
+> Let p be an odd prime and t₁, …, t₄ residues modulo p whose elementary symmetric functions
+> are 1, −7, −2, 9 (so f = (t − t₁)…(t − t₄) modulo p). Let p = s·normU(a, b, c, d) with
+> s = ±1. Then for every root β of f modulo p, −(β + 2) is a square modulo p exactly when
+> s = +1. (`TetrahedralSign.rule1`)
+
+This is Lemma 2 and Theorem 1 for rule 1 with no Hilbert symbol and no computed field fact. The
+proof follows a route proposed by Astra. The forms of π and of −uπ on ℤ⁴ have the same
+determinant ±p. `start` finds bases in which their leading minors are odd and agree modulo 4
+(using m = u³ − 5u² + 8u − 3 with m² ≡ −u modulo 4, lifted to a matrix of determinant −1, and a
+finite check modulo 2). `prepare` makes consecutive leading minors coprime by three shears
+chosen with the Chinese remainder theorem, without changing anything modulo 4. `three_rel`
+shows that the product of the two third minors and −r is a square modulo p, where r is a common
+root of g and π modulo p. `inertia` shows that the numbers of negative squares of the two forms
+add up to 4; it works in ℚ[X]/(g) and uses (u² − 1)² + (5u)² = u(9u² + 14) and
+9u² + 14 = (3u)² + 3² + 2² + 1² in place of real embeddings. `Gram.sign_of_certificate`
+(Astra's Lean text) turns these facts into the Jacobi symbol (−r / p) = s by repeated quadratic
+reciprocity. `vieta_norm` shows normU is the product of π over the four roots, so π vanishes
+at one of them, and `sign_well_defined` carries the answer to every root.
+
+Checked on 2026-12-22 by a GitHub Actions build (`lake build`, Lean 4 v4.38.0-rc2, Mathlib
+commit 99176ec; versions pinned in `lean-toolchain` and `lake-manifest.json`): no errors, no
+`sorry`, and `#print axioms` for `rule1` reports only `propext`, `Classical.choice` and
+`Quot.sound`. The file is now too large for the web checker at live.lean-lang.org to finish.
+Examples checked in the file: normU(11, −2, 0, 0) = 599 (the element 7 − 2t) and
+normU(2, 6, −6, 1) = −241 (the element t³ − 6t − 2).
+
+Not in Lean: that the square class of −(β + 2) is the Frobenius sign (Lemma 1, which rests on
+computed field facts), that each split prime is ± a norm, Lemma 3, Theorem 2 (rule 2), and the
+general statement. The Lean text of Astra's part was typed in from Astra's chat output by
+Claude; Astra's original files are not yet in this repository.
