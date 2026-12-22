@@ -38,14 +38,14 @@ sources:
       literature search was not exhaustive and novelty is unknown; it is a direct consequence
       of class field theory and specialists may know it.
     author_endorsement: "n/a"
-  - title: "Totally ramified branched covers of elliptic curves / SL(2,3) lifts of A4 fields (arXiv:1210.2773)"
+  - title: "Invariants for A₄ fields and the Cohen–Lenstra heuristics"
     authors: ["S. Rubinstein-Salzedo"]
     id: "arXiv:1210.2773"
     type: "paper"
     relationship: "background"
     note: >-
-      Uses the quartic of conductor 163 and constructs SL(2,3) extensions; states no splitting
-      rule. The title given here is a description, not the paper's exact title. Not formalized.
+      Works with the quartic of conductor 163 and constructs SL(2,3) extensions; states no
+      splitting rule. Not formalized here.
     author_endorsement: "not-contacted"
   - title: "LMFDB: Artin representation 2.163.8t12.1 and number field 4.4.26569.1"
     authors: ["The LMFDB Collaboration"]
@@ -56,7 +56,11 @@ sources:
     author_endorsement: "n/a"
 
 related_formalizations:
-  - "https://github.com/crispinmuessle/quaternion-sign"
+  - id: "https://github.com/crispinmuessle/quaternion-sign"
+    relationship: "other"
+    note: >-
+      Earlier project by the same author on the analogous sign for the quaternion group and
+      primes x² + 30y² (Palomar entry PALOMAR-2026-12-19-000053). No Lean code is shared.
 
 classification:
   arxiv: ["math.NT"]
