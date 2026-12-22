@@ -37,3 +37,7 @@ jobs:
       # The statements are deliberately sorried, so warnings are expected there.
       - name: Check the statements
         run: lake build Challenge
+      # Comparator: Solution proves exactly the statements of Challenge.
+      # (Our own code, so the sandbox is not needed here; Palomar runs it sandboxed.)
+      - name: Comparator
+        run: lake comparator --inadvisably-no-sandbox
