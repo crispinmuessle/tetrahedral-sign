@@ -7,7 +7,15 @@ local factor works"); this note writes it out step by step.
 **Status.** The argument is short and uses only the product formula for the quadratic Hilbert
 symbol. It also uses the facts about the two quartic fields listed below, which were computed with
 PARI/GP (class groups with `bnfcertify`) and not proved by hand. It has not been checked by a
-specialist and it is not formalized.
+specialist and it is not formalized, apart from one elementary step (see the last section).
+
+**Review.** GPT-6.3 Astra (OpenAI) reviewed the first version of this note step by step on
+2026-12-22 and reran the field computations. It found no error in either theorem and asked for
+four clarifications, all made in this version: the symmetry of the Hilbert symbol is now stated
+and cited in Lemma 3, Lemma 1 says why p is unramified, Lemma 2 says why (π) is prime, and
+Theorem 2 has its one-line proof. Astra also supplied the shorter argument for the last paragraph
+of Rule 2 and the certificate used in the Lean file. This is a second AI system agreeing, not a
+referee.
 
 Notation: for a number field K, a prime ideal P of odd residue characteristic and an element a
 prime to P, (a/P) = ±1 is the quadratic residue symbol: +1 exactly when a is a square modulo P.
@@ -21,6 +29,7 @@ For a place v of K, (a, b)_v is the quadratic Hilbert symbol.
   at v, then (a, b)_v = (a/v).
 - (H4) If v is a finite place, K_v(√a)/K_v is unramified and b is a unit at v, then (a, b)_v = 1.
 - (H5) If v is a real place, (a, b)_v = −1 exactly when a and b are both negative at v.
+- (H6) Symmetry: (a, b)_v = (b, a)_v.
 
 ## Rule 1 (conductor 163)
 
@@ -29,14 +38,15 @@ K = ℚ(t), f(t) = t⁴ − t³ − 7t² + 2t + 9 = 0, ε = −(t + 2).
 Computed facts:
 
 - (A1) The ring of integers of K is ℤ[t], and K has class number 1.
-- (A2) Every unit of K has norm +1.
+- (A2) Every unit of K has norm +1. (Not needed below. It also follows from the argument of
+  Lemma 2 applied to a unit in place of π.)
 - (A3) ε is a unit (its norm is f(−2) = 1) and it is negative at all four real places of K: the
   four real roots of f are about −1.918, −1.244, 1.334 and 2.827, all greater than −2.
 - (A4) ε ≡ (1 + t² + t³)² modulo 4ℤ[t]. Hence K(√ε)/K is unramified at the primes above 2: the
   element (1 + t² + t³ + √ε)/2 is integral and its minimal polynomial has unit discriminant ε.
 - (A5) t² − 8 = ε·(t³ − 3t² − 2t + 7)², so K(√(t² − 8)) = K(√ε) =: K₈.
 - (A6) The Galois closure L of K₈ over ℚ has group SL(2,3) and degree 24. The splitting field M of
-  f has group A₄ and degree 12.
+  f has group A₄ and degree 12. The discriminant of L is a power of 163.
 
 Let p be an odd prime, p ≠ 163, for which f has four roots mod p. Then p splits completely in K and
 in M. For a root r of f mod p let P = (p, t − r), a prime of K of norm p.
@@ -45,8 +55,8 @@ in M. For a root r of f mod p let P = (p, t − r), a prime of K of norm p.
 the Legendre symbol of −(r + 2) modulo p. In particular this symbol is the same for all four roots.
 
 *Proof.* K₈ is not contained in M: otherwise its Galois closure L would be contained in M, which
-has smaller degree. So L = M·K₈ and restriction is an isomorphism from Gal(L/M) to Gal(K₈/K). Let
-𝔓 be a prime of L above P. Since p splits completely in M, the Frobenius of 𝔓 over ℚ lies in
+has smaller degree. So L = M·K₈ and restriction is an isomorphism from Gal(L/M) to Gal(K₈/K). The
+prime p is unramified in L by (A6). Let 𝔓 be a prime of L above P. Since p splits completely in M, the Frobenius of 𝔓 over ℚ lies in
 Gal(L/M) and is the sign of p; it does not depend on 𝔓 because Gal(L/M) is the centre of SL(2,3).
 Since P has residue degree 1, the restriction of this Frobenius to K₈ is the Frobenius of P in
 K₈/K, which is trivial exactly when ε is a square modulo P. Modulo P, t is r. ∎
@@ -54,7 +64,8 @@ K₈/K, which is trivial exactly when ε is a square modulo P. Modulo P, t is r.
 **Lemma 2.** Let π be an element of ℤ[t] whose norm is p or −p. Then (ε/π) is the sign of the
 norm of π.
 
-*Proof.* Apply (H1) to a = ε and b = π. At a finite place of odd residue characteristic other
+*Proof.* The ideal (π) has norm p, so it is a prime ideal of K above p, and (ε/π) means
+(ε/(π)). Apply (H1) to a = ε and b = π. At a finite place of odd residue characteristic other
 than (π), both are units and the symbol is 1 by (H2). At the places above 2 it is 1 by (H4) and
 (A4), since π is a unit there. At (π) it is (ε/π) by (H3). At a real place it is −1 exactly when
 π is negative there, by (H5) and (A3). So (ε/π) = (−1)^n, where n is the number of real places at
@@ -82,7 +93,7 @@ Computed facts:
 - (B4) w is positive at all four real places of K.
 - (B5) w ≡ (1 + t + t³)² modulo 4ℤ[t], so K(√w)/K is unramified at the primes above 2.
 - (B6) The Galois closure L of K(√w) over ℚ has group SL(2,3), degree 24, and is totally real.
-  The splitting field M of f has group A₄.
+  The splitting field M of f has group A₄. The discriminant of L is divisible only by 3 and 61.
 - (B7) w·(8 − t²) = 3.
 
 Let p be a prime other than 2, 3 and 61 for which f has four roots mod p, r one of the roots,
@@ -94,20 +105,24 @@ r³ + 3r² + r modulo p, and it is the same for all four roots.
 
 *Proof.* Apply (H1) to a = w and b = π. Finite places of odd residue characteristic other than
 (π) and 𝔮: 1 by (H2) and (B3). Places above 2: 1 by (H4) and (B5). Real places: 1 by (H5) and
-(B4). At (π): (w/π) by (H3). At 𝔮: w has valuation 1 and π is a unit, so the symbol is (π/𝔮) by
-(H3). Hence (w/π) = (π/𝔮). By (B2), π maps to z = (a − c) + (b − d)i in 𝔽₉, and z is a square in
+(B4). At (π): (w/π) by (H3). At 𝔮: w has valuation 1 and π is a unit, so
+(w, π)_𝔮 = (π, w)_𝔮 = (π/𝔮) by (H6) and (H3). Hence (w/π) = (π/𝔮). By (B2), π maps to z = (a − c) + (b − d)i in 𝔽₉, and z is a square in
 𝔽₉ exactly when z⁴ = 1. Since z⁴ = z·z³ is the norm of z to 𝔽₃, which is (a − c)² + (b − d)², the
 claim follows. (This norm is not 0 mod 3, because π is prime to 3.) ∎
 
 **Theorem 2.** For such p, write p or −p as the norm of π = a + bt + ct² + dt³, which is possible
 by (B1). The sign of p is +1 exactly when (a − c)² + (b − d)² ≡ 1 (mod 3).
 
+*Proof.* (π) is a prime of K above p, the sign of p is (w/π) as in Lemma 1, and Lemma 3 gives
+its value. ∎
+
 **The totally complex field over the same quartic.** Its radicand is w′ = t² − 8 = −3/w by (B7).
 So (w′/π) = (−3/π)(w/π), and (−3/π) is the Legendre symbol of −3 modulo p, which is +1 exactly
 when p ≡ 1 (mod 3). The same argument as in Lemma 2, applied to w′ directly (it is negative at
 all four real places, has valuation 1 at 𝔮, and is a square modulo 4), gives
 (w′/π) = (w/π)·sign N(π). Comparing the two: N(π) = p when p ≡ 1 (mod 3) and N(π) = −p when
-p ≡ 2 (mod 3).
+p ≡ 2 (mod 3). (Astra's shorter proof of this last fact: since 3 = 𝔮² as ideals, N(π) is congruent
+modulo 3 to the square of the norm of z from 𝔽₉ to 𝔽₃, which is 1.)
 
 ## What is and is not proved here
 
@@ -118,16 +133,24 @@ p ≡ 2 (mod 3).
 - The general statement in the README, for all cyclic cubic fields with 2-class group (2,2), is
   not proved here. It has only been tested.
 
-## A first target for Lean
+## What Lean checks
 
 The reciprocity step (Lemma 2, Lemma 3) needs the Hilbert product formula for a quartic field,
-which Mathlib does not have. A statement that can be checked by a polynomial identity alone is
-the last sentence of Lemma 1:
+which Mathlib does not have. One step is elementary and is checked in Lean, in
+[`TetrahedralSign.lean`](../TetrahedralSign.lean): the last sentence of Lemma 1 for rule 1.
 
-> Let p be a prime other than 2 and 163, and let r₁ ≠ r₂ be roots of f modulo p. Then
-> (r₁ + 2)(r₂ + 2) is a nonzero square modulo p. So −(r₁ + 2) is a square modulo p exactly when
-> −(r₂ + 2) is.
+> Let a ≠ b be roots of f = t⁴ − t³ − 7t² + 2t + 9 in a field. Then (a + 2)(b + 2) is a nonzero
+> square. So, modulo any prime p, −(a + 2) is a square exactly when −(b + 2) is.
 
-It follows from an explicit polynomial G(a, b) with integer coefficients such that
-G(a, b)² − 163²·(a + 2)(b + 2) is an integer combination of f(a) and (f(a) − f(b))/(a − b).
-This identity has been found and checked by computer (2026-12-22). It is not yet written in Lean.
+The proof is a polynomial identity found by Astra: with
+H = a² + b² + ab(a + b) − 3(a + b) − 7 and P(a, b) = a³ + a²b + a² + 2ab − 6a + b − 7,
+
+    (a − b)·(H² − (a − b)²(a + 2)(b + 2)) = P(b, a)·f(a) − P(a, b)·f(b),
+
+so (a + 2)(b + 2) = (H/(a − b))² for two distinct roots. The file was checked on 2026-12-22 at
+<https://live.lean-lang.org> with Lean 4 v4.38.0-rc2 and the latest Mathlib: no errors, no
+`sorry`, and `#print axioms` reports only `propext`, `Classical.choice` and `Quot.sound`.
+
+Not in Lean: Lemma 2, Lemma 3, Theorems 1 and 2, and the computed facts. Astra has proposed a
+route to Lemma 2 through ordinary Jacobi reciprocity for the leading minors of two integer
+matrices. It has an open step (a choice of compatible bases) and has not been checked by Claude.

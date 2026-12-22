@@ -10,8 +10,10 @@ of the 16-cell.
 
 **Status: tested by computer, with a proof on paper that no specialist has checked.** Rules 1 and 2
 are proved in [`note/proof.md`](note/proof.md) from Hilbert reciprocity, using facts about the two
-fields that were computed and not proved by hand. The general statement is only tested. There is no
-Lean formalization. Nothing here is claimed to be new; see [Is this new?](#is-this-new)
+fields that were computed and not proved by hand. The general statement is only tested. Lean checks
+one elementary step, that the sign in rule 1 does not depend on the root
+([`TetrahedralSign.lean`](TetrahedralSign.lean)); the rules themselves are not formalized. Nothing
+here is claimed to be new; see [Is this new?](#is-this-new)
 
 ## The sign
 
@@ -97,15 +99,19 @@ This is a sketch. For the two explicit rules above, a proof is written out in
 
 Not checked, or not done:
 
-- The proof of rules 1 and 2 in [`note/proof.md`](note/proof.md) was written on 2026-12-22. It
-  rests on computed facts about the two fields and has not been checked by a specialist.
+- The proof of rules 1 and 2 in [`note/proof.md`](note/proof.md) was written on 2026-12-22 and
+  reviewed step by step by Astra, which found no error. It rests on computed facts about the two
+  fields and has not been checked by a specialist.
 - The general statement has no written proof. The sketch above was read and accepted by Astra,
   which added two points (the 2-class group of K₄ injects into that of M, and L is unique). That
   is a second AI system agreeing, not a proof.
 - Astra states that the fields of rule 2 have the smallest octic discriminant, 3⁶·61⁴, among fields
   of this kind with finite ramification over M ([`astra/README.md`](astra/README.md),
   [`astra/minimum.gp`](astra/minimum.gp)). This has not been checked by anyone else.
-- No Lean formalization.
+- Lean checks only that the sign in rule 1 is the same for all four roots
+  ([`TetrahedralSign.lean`](TetrahedralSign.lean), checked at <https://live.lean-lang.org> on
+  2026-12-22 with Lean 4 v4.38.0-rc2 and the latest Mathlib: no errors, no `sorry`). The rules
+  themselves are not formalized.
 - Not checked by a specialist in algebraic number theory.
 
 ## Is this new?
@@ -131,18 +137,20 @@ published.
 Within the project, the statements were found and the computations run by the AI systems:
 
 - Claude (Anthropic) found rule 1 and the general statement on 2026-12-21, gave the sketch of the
-  reason, wrote and ran `checks/check_24cell.py`, rechecked Astra's lists, and wrote out the
-  proof in `note/proof.md`.
+  reason, wrote and ran `checks/check_24cell.py`, rechecked Astra's lists, wrote out the
+  proof in `note/proof.md`, and wrote the Lean file.
 - GPT-6.3 Astra (OpenAI) checked rule 1 independently with its own formula for the sign
   (w = t² − 8) up to 10⁸, added the two points to the argument, found rule 2 and the explanation
   of its remainder mod 3 (the local argument that the proof note writes out), and made the
-  minimality statement. Astra's files are in
+  minimality statement. It reviewed the proof note and found the polynomial identity that the
+  Lean file checks. Astra's files are in
   [`astra/`](astra/) exactly as Astra wrote them.
 - Computations were done with PARI/GP.
 
 ## Files
 
 - [`note/proof.md`](note/proof.md): the proof of rules 1 and 2.
+- [`TetrahedralSign.lean`](TetrahedralSign.lean): the Lean file (Lean 4 with Mathlib).
 - [`checks/`](checks/): Claude's scripts and the survey table. They need Python 3 with
   [cypari2](https://github.com/sagemath/cypari2).
 - [`astra/`](astra/): Astra's package, unchanged. `Tetrahedral-checks.zip` is the original file
