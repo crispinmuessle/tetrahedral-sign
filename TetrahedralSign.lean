@@ -19,6 +19,15 @@ import Mathlib
    determinant of the Hankel form `(x, y) ↦ λ(π x y)`. Then for every root `β` of `f` modulo `p`,
    `−(β + 2)` is a square exactly when `s = 1`.
 
+4. `Tetrahedral.normU_Z`, `Tetrahedral.normU_Q`: `normU a b c d` is the algebra norm of
+   `a + b u + c u² + d u³` in `ℤ[X]/(g)` and in `ℚ[X]/(g)`. `TetrahedralSign.w_square_iff`: for a
+   root `t` of `f` in any commutative ring, `t² − 8` is a square exactly when `−(t + 2)` is.
+   `TetrahedralSign.rule1_norm` is rule 1 stated with the algebra norm and with `β² − 8`.
+
+The hypotheses of part 3 allow repeated roots, so `rule1` also covers the ramified prime 163
+(`normU 23 (−38) 10 0 = −163`). Reading the square class as a Frobenius needs four distinct
+roots, that is p ≠ 163; that reading is not formalized.
+
 How part 3 is proved. The two integral forms of `π` and of `−uπ` have the same determinant `±p`.
 `start` gives them bases in which their leading minors are odd and agree modulo 4; `prepare`
 makes consecutive minors coprime by shears chosen with the Chinese remainder theorem;
@@ -30,7 +39,8 @@ symbol by repeated quadratic reciprocity.
 Credit. The certificate `H`, `P` in part 1, the strategy of the proof of part 3, and the Lean
 text of the sections `Tetrahedral.Minors`, `Tetrahedral.Jacobi` and the first `Tetrahedral.Gram`
 section (ending with `sign_of_certificate`) are by GPT-6.3 Astra (OpenAI); that Lean text was
-transcribed here from Astra's output. All other Lean in this file was written by Claude
+transcribed here from Astra's output. Part 4 except `rule1_w` and `rule1_norm` is also by Astra,
+from its review of `rule1`. All other Lean in this file was written by Claude
 (Anthropic). The work was directed by Crispin Muessle.
 -/
 
@@ -2614,6 +2624,22 @@ theorem rule1_w (p : ℕ) [hp : Fact p.Prime] (hp2 : p ≠ 2) (t1 t2 t3 t4 : ZMo
     (β : ZMod p) (hβ : f β = 0) : IsSquare (β^2 - 8) ↔ s = 1 :=
   (w_square_iff β hβ).trans (rule1 p hp2 t1 t2 t3 t4 h1 h2 h3 h4 a b c d s hs hN β hβ)
 
+/-- **Rule 1, stated with the algebra norm.**  Let `p` be an odd prime modulo which `f` has four
+roots, and let `p = s · N(a + b u + c u² + d u³)` with `s = ±1`, where `N` is the norm of
+`ℤ[X]/(g)` over `ℤ` and `u` is the class of `X`.  Then for every root `β` of `f` modulo `p`,
+`β² − 8` is a square exactly when `s = 1`. -/
+theorem rule1_norm (p : ℕ) [hp : Fact p.Prime] (hp2 : p ≠ 2) (t1 t2 t3 t4 : ZMod p)
+    (h1 : t1 + t2 + t3 + t4 = 1)
+    (h2 : t1*t2 + t1*t3 + t1*t4 + t2*t3 + t2*t4 + t3*t4 = -7)
+    (h3 : t1*t2*t3 + t1*t2*t4 + t1*t3*t4 + t2*t3*t4 = -2)
+    (h4 : t1*t2*t3*t4 = 9)
+    (a b c d s : ℤ) (hs : s = 1 ∨ s = -1)
+    (hN : (p:ℤ) = s * Algebra.norm ℤ ((a : AdjoinRoot Tetrahedral.gZ) + b * Tetrahedral.uZ
+      + c * Tetrahedral.uZ^2 + d * Tetrahedral.uZ^3))
+    (β : ZMod p) (hβ : f β = 0) : IsSquare (β^2 - 8) ↔ s = 1 :=
+  rule1_w p hp2 t1 t2 t3 t4 h1 h2 h3 h4 a b c d s hs
+    (by rw [hN, Tetrahedral.normU_Z]) β hβ
+
 end TetrahedralSign
 
 #print axioms TetrahedralSign.sign_well_defined
@@ -2625,3 +2651,4 @@ end TetrahedralSign
 #print axioms Tetrahedral.normU_Z
 #print axioms TetrahedralSign.w_square_iff
 #print axioms TetrahedralSign.rule1_w
+#print axioms TetrahedralSign.rule1_norm
