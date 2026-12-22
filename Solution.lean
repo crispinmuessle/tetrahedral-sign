@@ -2649,6 +2649,50 @@ theorem rule1_norm (p : ℕ) [hp : Fact p.Prime] (hp2 : p ≠ 2) (t1 t2 t3 t4 : 
 
 end TetrahedralSign
 
+/-! ## The statements of `Challenge.lean`
+
+The same results, stated without any auxiliary definition: the quartic `f` and the norm form `G`
+are written out, and the ring is `ℤ[X]/(g)` with `g` written out.  These are the declarations
+that Comparator matches against `Challenge.lean`. -/
+
+namespace Tetrahedral163
+
+open Polynomial
+
+theorem sign_well_defined (p : ℕ) [Fact p.Prime] (a b : ZMod p)
+    (ha : a ^ 4 - a ^ 3 - 7 * a ^ 2 + 2 * a + 9 = 0)
+    (hb : b ^ 4 - b ^ 3 - 7 * b ^ 2 + 2 * b + 9 = 0) (hab : a ≠ b) :
+    IsSquare (-(a + 2)) ↔ IsSquare (-(b + 2)) :=
+  TetrahedralSign.sign_well_defined p a b ha hb hab
+
+theorem w_square_iff {R : Type*} [CommRing R] (t : R)
+    (ht : t ^ 4 - t ^ 3 - 7 * t ^ 2 + 2 * t + 9 = 0) :
+    IsSquare (t ^ 2 - 8) ↔ IsSquare (-(t + 2)) :=
+  TetrahedralSign.w_square_iff t ht
+
+theorem rule1_linear (p : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) (x y : ℤ) (hx : x ≠ 0)
+    (hy : y ≠ 0) (hxy : IsCoprime x y) (s : ℤ) (hs : s = 1 ∨ s = -1)
+    (hG : (p : ℤ) = s * (x ^ 4 + 9 * x ^ 3 * y + 23 * x ^ 2 * y ^ 2 + 14 * x * y ^ 3 + y ^ 4))
+    (b : ZMod p) (hb : b ^ 4 - b ^ 3 - 7 * b ^ 2 + 2 * b + 9 = 0) :
+    IsSquare (-(b + 2)) ↔ s = 1 :=
+  TetrahedralSign.rule1_linear p hp2 x y hx hy hxy s hs hG b hb
+
+theorem rule1 (p : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) (t1 t2 t3 t4 : ZMod p)
+    (h1 : t1 + t2 + t3 + t4 = 1)
+    (h2 : t1 * t2 + t1 * t3 + t1 * t4 + t2 * t3 + t2 * t4 + t3 * t4 = -7)
+    (h3 : t1 * t2 * t3 + t1 * t2 * t4 + t1 * t3 * t4 + t2 * t3 * t4 = -2)
+    (h4 : t1 * t2 * t3 * t4 = 9)
+    (a b c d s : ℤ) (hs : s = 1 ∨ s = -1)
+    (u : AdjoinRoot (X ^ 4 - 9 * X ^ 3 + 23 * X ^ 2 - 14 * X + 1 : ℤ[X]))
+    (hu : u = AdjoinRoot.root _)
+    (hN : (p : ℤ) = s * Algebra.norm ℤ (a + b * u + c * u ^ 2 + d * u ^ 3))
+    (β : ZMod p) (hβ : β ^ 4 - β ^ 3 - 7 * β ^ 2 + 2 * β + 9 = 0) :
+    IsSquare (β ^ 2 - 8) ↔ s = 1 := by
+  subst hu
+  exact TetrahedralSign.rule1_norm p hp2 t1 t2 t3 t4 h1 h2 h3 h4 a b c d s hs hN β hβ
+
+end Tetrahedral163
+
 #print axioms TetrahedralSign.sign_well_defined
 #print axioms TetrahedralSign.rule1_linear
 #print axioms Tetrahedral.Gram.sign_of_certificate
@@ -2659,3 +2703,7 @@ end TetrahedralSign
 #print axioms TetrahedralSign.w_square_iff
 #print axioms TetrahedralSign.rule1_w
 #print axioms TetrahedralSign.rule1_norm
+#print axioms Tetrahedral163.sign_well_defined
+#print axioms Tetrahedral163.w_square_iff
+#print axioms Tetrahedral163.rule1_linear
+#print axioms Tetrahedral163.rule1

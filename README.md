@@ -13,7 +13,7 @@ that no specialist has checked.** The statements are in [`Challenge.lean`](Chall
 [`Solution.lean`](Solution.lean) proves rule 1 in
 the form "for an odd prime p modulo which the quartic has four roots, and p = s·N(a + bu + cu² +
 du³) with s = ±1 and u = t + 2, the number −(β + 2) is a square modulo p for every root β exactly
-when s = +1" (theorem `TetrahedralSign.rule1`). The file builds with Lean 4 and Mathlib on GitHub
+when s = +1" (theorem `Tetrahedral163.rule1` in the statements file). The file builds with Lean 4 and Mathlib on GitHub
 (see the "Lean check" workflow), with no `sorry` and only the three standard axioms. Two things
 are not in Lean: that −(β + 2) being a square is the same as the Frobenius sign defined below (a
 computed field fact, see [`note/proof.md`](note/proof.md)), and that every such prime is ± a norm.
@@ -118,7 +118,7 @@ Not checked, or not done:
   built on GitHub on 2026-12-22 with Lean 4 v4.38.0-rc2 and Mathlib, no errors, no `sorry`): for
   an odd prime p modulo which the quartic has four roots and p = ±N(a + bu + cu² + du³), u = t + 2,
   the number β² − 8 is a square modulo p for every root β exactly when the norm is +p
-  (`rule1_norm`; N is the norm of the ring ℤ[X]/(g), g the quartic of u). Lean also checks that
+  (`Tetrahedral163.rule1`; N is the norm of the ring ℤ[X]/(g), g the quartic of u). Lean also checks that
   β² − 8 and −(β + 2) have the same square class. The four roots may repeat in the Lean statement,
   so it also holds for p = 163 (−163 is a norm, and the number is not a square); reading the
   square class as a Frobenius sign needs four distinct roots, p ≠ 163. Lean does not check that

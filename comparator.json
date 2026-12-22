@@ -2,10 +2,14 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "TetrahedralSign.sign_well_defined",
-    "TetrahedralSign.w_square_iff",
-    "TetrahedralSign.rule1_linear",
-    "TetrahedralSign.rule1_norm"
+    "Tetrahedral163.sign_well_defined",
+    "Tetrahedral163.w_square_iff",
+    "Tetrahedral163.rule1_linear",
+    "Tetrahedral163.rule1"
   ],
-  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
 }

@@ -28,7 +28,7 @@ sources:
       - "Crispin Muessle"
     id: "https://github.com/crispinmuessle/tetrahedral-sign"
     type: "original-proof"
-    location: "Challenge.lean, rule1_norm and rule1_linear"
+    location: "Challenge.lean, rule1 and rule1_linear"
     relationship: "other"
     note: >-
       Found within this project and first written down here; note/proof.md gives a proof on
@@ -78,19 +78,19 @@ status:
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
   main_results:
-    - declaration: "TetrahedralSign.rule1_norm"
+    - declaration: "Tetrahedral163.rule1"
       file: "Solution.lean"
       comparator_config: "comparator.json"
       literature_dependencies:
         - statement: "The square class of β² − 8 mod p is the Frobenius of p in Gal(L/M); needed only to interpret the result, not used in the proof"
           source: "Rule 1: for a prime p modulo which t⁴ − t³ − 7t² + 2t + 9 has four roots, the tetrahedral sign of p is +1 exactly when p, not −p, is a norm from Z[t]"
-    - declaration: "TetrahedralSign.sign_well_defined"
+    - declaration: "Tetrahedral163.sign_well_defined"
       file: "Solution.lean"
       comparator_config: "comparator.json"
-    - declaration: "TetrahedralSign.w_square_iff"
+    - declaration: "Tetrahedral163.w_square_iff"
       file: "Solution.lean"
       comparator_config: "comparator.json"
-    - declaration: "TetrahedralSign.rule1_linear"
+    - declaration: "Tetrahedral163.rule1_linear"
       file: "Solution.lean"
       comparator_config: "comparator.json"
 
@@ -102,7 +102,7 @@ automation:
       tool_setup: >-
         Claude Fable 5.2 (Anthropic). Found rule 1 numerically, wrote the paper proof in
         note/proof.md, and wrote the Lean for sign_well_defined, rule1_linear and, for
-        rule1_norm, the parts that construct the certificate (prepared bases, matching modulo
+        rule 1, the parts that construct the certificate (prepared bases, matching modulo
         4, the determinant relation modulo p, the signature comparison) and the final
         assembly. Ran numerical checks with PARI/GP. Packaged this repository for Palomar.
       prompting_notes: >-
@@ -113,7 +113,7 @@ automation:
       models: ["GPT-6.3 Astra (OpenAI)"]
       tool_setup: >-
         Checked rule 1 independently up to 10⁸ and found rule 2. Found the certificate behind
-        sign_well_defined. Devised the elementary proof strategy of rule1_norm and wrote the
+        sign_well_defined. Devised the elementary proof strategy of rule 1 and wrote the
         Lean for its arithmetic core (Tetrahedral.Minors, Tetrahedral.Jacobi,
         Gram.sign_of_certificate), for the identification of the determinant with the algebra
         norm (normU_Z, normU_Q) and for w_square_iff. Reviewed the final statement.
@@ -126,7 +126,7 @@ fidelity:
     The sign is defined concretely (square class of β² − 8 mod p) rather than as a Frobenius in
     a number field. The norm is the norm of the ring Z[X]/(g) over Z; that this ring is the
     ring of integers of the quartic field is not formalized. The four roots of f mod p are
-    given by their elementary symmetric functions and may repeat, so rule1_norm also covers
+    given by their elementary symmetric functions and may repeat, so rule1 also covers
     p = 163, where the Frobenius reading does not apply.
 
 review:
