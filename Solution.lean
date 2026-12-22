@@ -1,3 +1,7 @@
+module
+
+public import Mathlib
+
 /-!
 # The tetrahedral sign for conductor 163: proofs
 
@@ -44,9 +48,6 @@ transcribed here from Astra's output. Part 4 except `rule1_w` and `rule1_norm` i
 from its review of `rule1`. All other Lean in this file was written by Claude
 (Anthropic). The work was directed by Crispin Muessle.
 -/
-module
-
-public import Mathlib
 
 @[expose] public section
 
