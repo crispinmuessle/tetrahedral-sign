@@ -38,15 +38,6 @@ jobs:
       - name: Check the statements
         run: lake build Challenge
       # Comparator: Solution proves exactly the statements of Challenge.
-      - name: Build landrun and lean4export
-        run: |
-          git clone --depth 1 https://github.com/Zouuup/landrun ../landrun
-          (cd ../landrun && go build -o landrun cmd/landrun/main.go)
-          git clone --depth 1 https://github.com/leanprover/lean4export ../lean4export
-          cp lean-toolchain ../lean4export/lean-toolchain
-          (cd ../lean4export && lake build) || echo "lean4export did not build"
+      # (Our own code, so the sandbox is not needed here; Palomar runs it sandboxed.)
       - name: Comparator
-        run: |
-          export PATH="$PWD/../lean4export/.lake/build/bin:$PWD/../landrun:$PATH"
-          lake comparator --help || true
-          lake comparator comparator.json
+        run: lake comparator --inadvisably-no-sandbox
