@@ -9,7 +9,8 @@ of the 16-cell.
 **By Crispin Muessle.** Found with AI assistance; see [How this was made](#how-this-was-made).
 
 **Status: rule 1 is machine-checked in Lean; rule 2 is tested by computer, with a proof on paper
-that no specialist has checked.** [`TetrahedralSign.lean`](TetrahedralSign.lean) proves rule 1 in
+that no specialist has checked.** The statements are in [`Challenge.lean`](Challenge.lean), a short file meant to be read, and
+[`Solution.lean`](Solution.lean) proves rule 1 in
 the form "for an odd prime p modulo which the quartic has four roots, and p = s·N(a + bu + cu² +
 du³) with s = ±1 and u = t + 2, the number −(β + 2) is a square modulo p for every root β exactly
 when s = +1" (theorem `TetrahedralSign.rule1`). The file builds with Lean 4 and Mathlib on GitHub
@@ -112,7 +113,8 @@ Not checked, or not done:
 - Astra states that the fields of rule 2 have the smallest octic discriminant, 3⁶·61⁴, among fields
   of this kind with finite ramification over M ([`astra/README.md`](astra/README.md),
   [`astra/minimum.gp`](astra/minimum.gp)). This has not been checked by anyone else.
-- Lean checks rule 1 as an arithmetic statement ([`TetrahedralSign.lean`](TetrahedralSign.lean),
+- Lean checks rule 1 as an arithmetic statement ([`Challenge.lean`](Challenge.lean) states it,
+  [`Solution.lean`](Solution.lean) proves it;
   built on GitHub on 2026-12-22 with Lean 4 v4.38.0-rc2 and Mathlib, no errors, no `sorry`): for
   an odd prime p modulo which the quartic has four roots and p = ±N(a + bu + cu² + du³), u = t + 2,
   the number β² − 8 is a square modulo p for every root β exactly when the norm is +p
@@ -168,7 +170,14 @@ Within the project, the statements were found and the computations run by the AI
 ## Files
 
 - [`note/proof.md`](note/proof.md): the proof of rules 1 and 2.
-- [`TetrahedralSign.lean`](TetrahedralSign.lean): the Lean file (Lean 4 with Mathlib).
+- [`Challenge.lean`](Challenge.lean): the statements, with their definitions and no proofs.
+- [`Solution.lean`](Solution.lean): the proofs (Lean 4 with Mathlib). With Lean installed, run
+  `lake exe cache get` and then `lake build`; GitHub Actions does the same on every push. The
+  proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+- [`comparator.json`](comparator.json): the statements in `Challenge.lean` that
+  [Comparator](https://github.com/leanprover/comparator) checks against `Solution.lean`.
+- [`formalization.yaml`](formalization.yaml): a description of the project in the
+  [formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) format.
 - [`checks/`](checks/): Claude's scripts and the survey table. They need Python 3 with
   [cypari2](https://github.com/sagemath/cypari2).
 - [`astra/`](astra/): Astra's package, unchanged. `Tetrahedral-checks.zip` is the original file

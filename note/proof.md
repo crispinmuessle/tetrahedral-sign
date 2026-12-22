@@ -137,7 +137,7 @@ modulo 3 to the square of the norm of z from 𝔽₉ to 𝔽₃, which is 1.)
 
 The reciprocity step (Lemma 2, Lemma 3) needs the Hilbert product formula for a quartic field,
 which Mathlib does not have. Rule 1 can be reached without it, and that is checked in Lean, in
-[`TetrahedralSign.lean`](../TetrahedralSign.lean).
+[`Solution.lean`](../Solution.lean).
 
 **First part: the last sentence of Lemma 1 for rule 1.**
 
