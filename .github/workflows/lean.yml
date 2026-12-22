@@ -31,5 +31,9 @@ jobs:
           if [ ! -f lake-manifest.json ]; then lake update; fi
           lake exe cache get
           cat lake-manifest.json
+      # The proofs must build with no warnings (so no sorry).
       - name: Check the proofs
-        run: lake build
+        run: lake build Solution --wfail
+      # The statements are deliberately sorried, so warnings are expected there.
+      - name: Check the statements
+        run: lake build Challenge

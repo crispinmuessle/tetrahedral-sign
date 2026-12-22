@@ -1,9 +1,12 @@
 name = "tetrahedralSign"
-defaultTargets = ["TetrahedralSign"]
+defaultTargets = ["Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 
 [[lean_lib]]
-name = "TetrahedralSign"
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

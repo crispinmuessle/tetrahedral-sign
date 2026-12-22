@@ -1,7 +1,8 @@
-import Mathlib
-
 /-!
-# The tetrahedral sign for conductor 163: what Lean checks
+# The tetrahedral sign for conductor 163: proofs
+
+This file is the proof (the Solution) for the statements in `Challenge.lean`. Build with
+`lake build`; the Lean and Mathlib versions are pinned in the project files.
 
 `f = t⁴ − t³ − 7t² + 2t + 9`, and `u = t + 2`, a root of `g = u⁴ − 9u³ + 23u² − 14u + 1`.
 
@@ -43,6 +44,11 @@ transcribed here from Astra's output. Part 4 except `rule1_w` and `rule1_norm` i
 from its review of `rule1`. All other Lean in this file was written by Claude
 (Anthropic). The work was directed by Crispin Muessle.
 -/
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace TetrahedralSign
 
