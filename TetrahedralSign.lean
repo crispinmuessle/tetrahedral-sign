@@ -2509,8 +2509,119 @@ theorem rule1 (p : ℕ) [hp : Fact p.Prime] (hp2 : p ≠ 2) (t1 t2 t3 t4 : ZMod 
 
 end TetrahedralSign
 
+/-! ## The determinant `normU` is the algebra norm; the two forms of the square test
+
+This section is by GPT-6.3 Astra (OpenAI), from its review of `rule1` on 2026-12-22, copied here
+from its chat output: `normU_of_power_basis`, `normU_Q`, `normU_Z`, the example for 163 and
+`w_square_iff`.  The last statement, `rule1_w`, combines `rule1` with `w_square_iff`. -/
+
+namespace Tetrahedral
+open Minors Matrix
+set_option maxHeartbeats 4000000
+
+theorem normU_of_power_basis {R S : Type*} [CommRing R] [CommRing S] [Algebra R S]
+    (u : S) (b : Module.Basis (Fin 4) R S) (hb : ∀ i, b i = u^(i : ℕ))
+    (hu : u^4 - 9*u^3 + 23*u^2 - 14*u + 1 = 0) (a x c d : ℤ) :
+    Algebra.norm R ((a : S) + x*u + c*u^2 + d*u^3) =
+      (normU a x c d : R) := by
+  have h0 : u * b 0 = b 1 := by simp [hb]
+  have h1 : u * b 1 = b 2 := by simp [hb]; ring
+  have h2 : u * b 2 = b 3 := by simp [hb]; ring
+  have h3 : u * b 3 = -b 0 + (14:R) • b 1 - (23:R) • b 2 + (9:R) • b 3 := by
+    simp [hb, Algebra.smul_def, map_ofNat]
+    linear_combination hu
+  have hM : Algebra.leftMulMatrix b u =
+      !![0,0,0,-1; 1,0,0,14; 0,1,0,-23; 0,0,1,9] := by
+    ext i j
+    rw [Algebra.leftMulMatrix_eq_repr_mul]
+    fin_cases j <;> fin_cases i <;>
+      simp [h0, h1, h2, h3]
+  rw [Algebra.norm_eq_matrix_det b]
+  simp only [map_add, map_mul, map_pow, map_intCast, hM]
+  rw [Matrix.det_succ_row_zero]
+  simp [Fin.sum_univ_succ, Matrix.det_fin_three, Matrix.submatrix_apply, Fin.succAbove,
+    Matrix.intCast_apply, pow_succ, Matrix.mul_apply, normU, Gram.four, Bgram, mom, d4, d3]
+  ring
+
+/-- In `ℚ[X]/(g)`, `normU a b c d` is the norm of `a + b u + c u² + d u³`. -/
+theorem normU_Q (a x c d : ℤ) :
+    Algebra.norm ℚ ((a : AdjoinRoot gQ) + x*uQ + c*uQ^2 + d*uQ^3) =
+      (normU a x c d : ℚ) := by
+  apply normU_of_power_basis uQ
+    ((AdjoinRoot.powerBasis gQ_ne).basis.reindex (Fin.castOrderIso dimQ).toEquiv) _ uQ_rel
+  intro i
+  rw [Module.Basis.reindex_apply, PowerBasis.basis_eq_pow, AdjoinRoot.powerBasis_gen]
+  rfl
+
+open Polynomial in
+/-- The quartic of `u = t + 2`, over `ℤ`. -/
+noncomputable def gZ : ℤ[X] := X^4 - 9*X^3 + 23*X^2 - 14*X + 1
+
+noncomputable def uZ : AdjoinRoot gZ := AdjoinRoot.root gZ
+
+/-- In `ℤ[X]/(g)`, `normU a b c d` is the norm of `a + b u + c u² + d u³`. -/
+theorem normU_Z (a x c d : ℤ) :
+    Algebra.norm ℤ ((a : AdjoinRoot gZ) + x*uZ + c*uZ^2 + d*uZ^3) =
+      normU a x c d := by
+  have hm : gZ.Monic := by unfold gZ; monicity!
+  have hd : (AdjoinRoot.powerBasis' hm).dim = 4 := by
+    rw [AdjoinRoot.powerBasis'_dim]
+    unfold gZ
+    compute_degree!
+  have hu : uZ^4 - 9*uZ^3 + 23*uZ^2 - 14*uZ + 1 = 0 := by
+    have ev {S : Type} [CommRing S] [Algebra ℤ S] (z : S) :
+        Polynomial.aeval z gZ = z^4 - 9*z^3 + 23*z^2 - 14*z + 1 := by
+      simp [gZ, map_ofNat]
+    rw [← ev uZ]
+    unfold uZ
+    rw [AdjoinRoot.aeval_eq, AdjoinRoot.mk_self]
+  simpa using normU_of_power_basis uZ
+    ((AdjoinRoot.powerBasis' hm).basis.reindex (Fin.castOrderIso hd).toEquiv)
+    (by
+      intro i
+      rw [Module.Basis.reindex_apply, PowerBasis.basis_eq_pow, AdjoinRoot.powerBasis'_gen]
+      rfl) hu a x c d
+
+/-- The ramified prime: 163 is (minus) a norm too.  `rule1` allows repeated roots, so it also
+applies to p = 163; the reading of the sign as a Frobenius does not. -/
+example : normU 23 (-38) 10 0 = -163 := by decide
+
+end Tetrahedral
+
+namespace TetrahedralSign
+
+/-- For a root t of f in any commutative ring, t² − 8 is a square exactly when −(t + 2) is. -/
+theorem w_square_iff {R : Type*} [CommRing R] (t : R) (ht : f t = 0) :
+    IsSquare (t^2 - 8) ↔ IsSquare (-(t + 2)) := by
+  unfold f at ht
+  constructor
+  · rintro ⟨y, hy⟩
+    refine ⟨y * (-t^3 - 2*t^2 + 2*t + 4), ?_⟩
+    linear_combination (-t^4 - 5*t^3 - 4*t^2 + 11*t + 14) * ht +
+      (-t^3 - 2*t^2 + 2*t + 4)^2 * hy
+  · rintro ⟨y, hy⟩
+    refine ⟨y * (t^3 - 3*t^2 - 2*t + 7), ?_⟩
+    linear_combination (t^3 - 3*t^2 - 3*t + 10) * ht +
+      (t^3 - 3*t^2 - 2*t + 7)^2 * hy
+
+/-- **Rule 1 with the radicand of the README**, w = t² − 8. -/
+theorem rule1_w (p : ℕ) [hp : Fact p.Prime] (hp2 : p ≠ 2) (t1 t2 t3 t4 : ZMod p)
+    (h1 : t1 + t2 + t3 + t4 = 1)
+    (h2 : t1*t2 + t1*t3 + t1*t4 + t2*t3 + t2*t4 + t3*t4 = -7)
+    (h3 : t1*t2*t3 + t1*t2*t4 + t1*t3*t4 + t2*t3*t4 = -2)
+    (h4 : t1*t2*t3*t4 = 9)
+    (a b c d s : ℤ) (hs : s = 1 ∨ s = -1) (hN : (p:ℤ) = s * Tetrahedral.normU a b c d)
+    (β : ZMod p) (hβ : f β = 0) : IsSquare (β^2 - 8) ↔ s = 1 :=
+  (w_square_iff β hβ).trans (rule1 p hp2 t1 t2 t3 t4 h1 h2 h3 h4 a b c d s hs hN β hβ)
+
+end TetrahedralSign
+
 #print axioms TetrahedralSign.sign_well_defined
 #print axioms TetrahedralSign.rule1_linear
 #print axioms Tetrahedral.Gram.sign_of_certificate
 #print axioms Tetrahedral.general_legendre
 #print axioms TetrahedralSign.rule1
+#print axioms Tetrahedral.normU_Q
+#print axioms Tetrahedral.normU_Z
+#print axioms TetrahedralSign.w_square_iff
+#print axioms TetrahedralSign.rule1_w
