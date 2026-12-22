@@ -115,10 +115,14 @@ Not checked, or not done:
 - Lean checks rule 1 as an arithmetic statement ([`TetrahedralSign.lean`](TetrahedralSign.lean),
   built on GitHub on 2026-12-22 with Lean 4 v4.38.0-rc2 and Mathlib, no errors, no `sorry`): for
   an odd prime p modulo which the quartic has four roots and p = ±N(a + bu + cu² + du³), u = t + 2,
-  the number −(β + 2) is a square modulo p for every root β exactly when the norm is +p. Lean does
-  not check that this square class is the Frobenius sign, nor that every such prime is ± a norm;
-  those rest on the computed field facts in the proof note. Rule 2 and the general statement are
-  not formalized.
+  the number β² − 8 is a square modulo p for every root β exactly when the norm is +p
+  (`rule1_norm`; N is the norm of the ring ℤ[X]/(g), g the quartic of u). Lean also checks that
+  β² − 8 and −(β + 2) have the same square class. The four roots may repeat in the Lean statement,
+  so it also holds for p = 163 (−163 is a norm, and the number is not a square); reading the
+  square class as a Frobenius sign needs four distinct roots, p ≠ 163. Lean does not check that
+  this square class is the Frobenius sign, that every such prime is ± a norm, or that ℤ[X]/(g) is
+  the ring of integers of K₄; those rest on the computed field facts in the proof note. Rule 2
+  and the general statement are not formalized.
 - Not checked by a specialist in algebraic number theory.
 
 ## Is this new?
@@ -154,7 +158,10 @@ Within the project, the statements were found and the computations run by the AI
   `sign_well_defined`, proposed the elementary route by which the Lean file proves rule 1 (two
   integral forms, Jacobi reciprocity on their leading minors, a four-square identity), and wrote
   the Lean text of the first sections of part 3 (up to `sign_of_certificate`), which Claude typed
-  in from Astra's output. Astra's files are in
+  in from Astra's output. Astra then reviewed the final Lean statement, found it faithful, pointed
+  out that it also covers p = 163, and supplied the Lean proofs that the determinant used for the
+  norm is the algebra norm (`normU_Z`, `normU_Q`) and that the two forms of the square test agree
+  (`w_square_iff`). Astra's files are in
   [`astra/`](astra/) exactly as Astra wrote them.
 - Computations were done with PARI/GP.
 

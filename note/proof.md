@@ -206,7 +206,16 @@ commit 99176ec; versions pinned in `lean-toolchain` and `lake-manifest.json`): n
 Examples checked in the file: normU(11, −2, 0, 0) = 599 (the element 7 − 2t) and
 normU(2, 6, −6, 1) = −241 (the element t³ − 6t − 2).
 
-Not in Lean: that the square class of −(β + 2) is the Frobenius sign (Lemma 1, which rests on
+Fourth part, added after Astra's review of the statement (2026-12-22): `normU_Z` and `normU_Q`
+show that normU(a, b, c, d) is the algebra norm of a + bu + cu² + du³ in ℤ[X]/(g) and in ℚ[X]/(g);
+`w_square_iff` shows that t² − 8 and −(t + 2) have the same square class for a root t of f in any
+commutative ring (both directions by explicit identities); `rule1_norm` is rule 1 stated with the
+algebra norm and with β² − 8. These proofs are Astra's, except `rule1_norm`, which combines them
+with `rule1`. Astra also pointed out that the Vieta hypotheses allow repeated roots, so the Lean
+theorem covers p = 163 as well: normU(23, −38, 10, 0) = −163, and −(β + 2) is then not a square.
+Lemma 1 above excludes 163, and so does the reading as a Frobenius sign.
+
+Not in Lean: that ℤ[X]/(g) is the ring of integers of K (g irreducible, (A1)); that the square class of −(β + 2) is the Frobenius sign (Lemma 1, which rests on
 computed field facts), that each split prime is ± a norm, Lemma 3, Theorem 2 (rule 2), and the
 general statement. The Lean text of Astra's part was typed in from Astra's chat output by
 Claude; Astra's original files are not yet in this repository.
